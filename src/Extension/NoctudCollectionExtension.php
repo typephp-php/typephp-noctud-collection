@@ -14,7 +14,7 @@ final class NoctudCollectionExtension implements ExtensionInterface
      * interfaces, logic traits, concrete classes, live views, and factory functions,
      * skipping internal stores, operations, exceptions, enums, and non-generic utilities.
      *
-     * @return array{include?: list<string>, stubs?: list<string>}
+     * @return array<string, mixed>
      */
     public function getConfig(): array
     {
