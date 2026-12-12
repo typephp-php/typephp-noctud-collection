@@ -1,0 +1,33 @@
+{
+    "name": "typephp/typephp-noctud-collection",
+    "description": "Make Noctud Collection enforce Reified generics at runtime with TypePHP",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "TypePHP\\NoctudCollection\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.4",
+        "typephp/typephp": "*",
+        "noctud/collection": "^0.2.1"
+    },
+    "require-dev": {
+        "pestphp/pest": "^5.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": [
+            "./vendor/bin/pest"
+        ]
+    }
+}
